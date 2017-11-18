@@ -1,1 +1,1 @@
-Welcome to the EROS-Platform wiki!
+Welcome to the EP wiki!
