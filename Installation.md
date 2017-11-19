@@ -43,6 +43,9 @@ We use sublime-text for editor and run through ssh
 # sudo wget -O /usr/local/bin/rmate \https://raw.github.com/aurora/rmate/master/rmate
 # sudo chmod a+x /usr/local/bin/rmate
 ```
+Running SSH Code
+`ssh -R 52698:localhost:52698 username@pc-name`
+
 Just open Sublime in **Slave** and run `rmate filename` from **Master**
 
 **Documented by Khilmi 2017**
