@@ -20,6 +20,13 @@ For **Master**, we use `eros` as **username** and `robot-name` as **pc name**
 eros ALL=(ALL) NOPASSWD: ALL
 %sys ALL=(ALL) NOPASSWD: ALL
 ```
+### Setting Up Background Run Application
+We use `screen` to run this platform in background mode
+```
+# sudo apt-get update
+# sudo apt-get install screen
+```
+
 
 ### Setting Up Editor
 
