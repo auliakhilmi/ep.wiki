@@ -1,4 +1,4 @@
-## This installation is eligible for EP-2017
+## This installation is eligible for EP-2018
 **Master** : PC that in robot body
 
 **Slave**  : Your PC
