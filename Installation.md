@@ -20,6 +20,14 @@ For **Master**, we use `eros` as **username** and `robot-name` as **pc name**
 eros ALL=(ALL) NOPASSWD: ALL
 %sys ALL=(ALL) NOPASSWD: ALL
 ```
+### ssh-keygen for ssh without password
+Change `ip_robot` with ip of robot.
+```
+# ssh-keygen
+# ssh-copy-id -i ~/.ssh/id_rsa.pub ip_robot
+# ssh-add
+# ssh ip_robot
+```
 ### Remove modemmanager for non-root access ttyUSB
 ```
 # sudo apt-get remove modemmanager
