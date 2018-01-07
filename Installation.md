@@ -80,8 +80,10 @@ Just open Sublime in **Slave** and run `rmate filename` from **Master**
 /env
 ```
 **Slave**
-`/ew`
+```
+/ew
+```
 
 Insert `/ew` to **PATH**
-`echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
+```echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc```
 **Documented by Khilmi 2017**
