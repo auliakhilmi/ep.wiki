@@ -93,7 +93,7 @@ Insert `/ew` to **PATH**
 
 ### Edit your hosts
 ```
-# nano /etc/hosts
+# sudo nano /etc/hosts
 ```
 Put your `ip_robot` and `robot-name` to use ssh with robot name as hostname
 
