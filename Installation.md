@@ -97,6 +97,6 @@ Insert `/ew` to **PATH**
 ```
 Put your `ip_robot` and `robot-name` to use ssh with robot name as hostname
 
-Example : `127.0.0.1 tigreal`
+Example : `10.42.43.44 tigreal`
 
 **Documented by Khilmi 2017**
