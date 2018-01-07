@@ -91,7 +91,7 @@ Insert `/ew` to **PATH**
 # source ~/.bashrc
 ```
 
-###Edit your hosts
+### Edit your hosts
 ```
 # nano /etc/hosts
 ```
