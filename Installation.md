@@ -72,4 +72,16 @@ We use sublime-text for editor and run through ssh
 
 Just open Sublime in **Slave** and run `rmate filename` from **Master**
 
+### Inserting Files to Master and Slave
+**Master**
+```
+/param
+/reborn_ws
+/env
+```
+**Slave**
+`/ew`
+
+Insert `/ew` to **PATH**
+`echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
 **Documented by Khilmi 2017**
