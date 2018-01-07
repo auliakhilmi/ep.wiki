@@ -95,7 +95,7 @@ Insert `/ew` to **PATH**
 ```
 # nano /etc/hosts
 ```
-Put your **Master** IP and **robot-name** 
+Put your `ip_robot` and `robot-name` to use ssh with robot name as hostname
 
 Example : `127.0.0.1 tigreal`
 
