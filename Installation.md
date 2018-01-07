@@ -87,8 +87,16 @@ Just open Sublime in **Slave** and run `rmate filename` from **Master**
 Insert `/ew` to **PATH**
 
 ```
-echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
-source ~/.bashrc
+# echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
+# source ~/.bashrc
 ```
+
+###Edit your hosts
+```
+# nano /etc/hosts
+```
+Put your **Master** IP and **robot-name** 
+
+Example : `127.0.0.1 tigreal`
 
 **Documented by Khilmi 2017**
