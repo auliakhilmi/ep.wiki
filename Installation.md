@@ -88,6 +88,7 @@ Insert `/ew` to **PATH**
 
 ```
 echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
+source ~/.bashrc
 ```
 
 **Documented by Khilmi 2017**
