@@ -85,11 +85,10 @@ Just open Sublime in **Slave** and run `rmate filename` from **Master**
 ```
 
 Insert `/ew` to **PATH**
-
-Run `sudo apt-get install php php-xml`
 ```
 # echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
 # source ~/.bashrc
+# sudo apt-get install php php-xml
 ```
 
 ### Edit your hosts
