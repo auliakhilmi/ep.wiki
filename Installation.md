@@ -84,6 +84,8 @@ Just open Sublime in **Slave** and run `rmate filename` from **Master**
 /ew
 ```
 
+### Setting ERio
+
 Insert `/ew` to **PATH**
 ```
 # echo 'export PATH=$PATH:~/ew/' >> ~/.bashrc
