@@ -56,7 +56,7 @@ We use sublime-text for editor and run through ssh
 ```
 2. Setting-Up Sublime package
 ```
-# git clone git://github.com/henrikpersson/rsub.git rsub
+# git clone https://github.com/randy3k/RemoteSubl.git rsub
 # mv rsub/ ~/.config/sublime-text-3/Packages/rsub
 ```
 
