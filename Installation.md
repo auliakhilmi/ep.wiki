@@ -10,17 +10,17 @@ For **Master**, we use `eros` as **username** and `robot-name` as **pc name**
 **Example** : `eros@fulan` -- `eros` as **username** and `fulan` as **pc name**
 
 ### Setting Up LAN Connection
-1. Enable `Desktop Sharing` for Controlling **Master** from **Slave**
-2. Install `openssh-server` for ssh
-3. Install `screen` for ssh running in background
-4. `chmod +x *` inside `/env` for running environment from ssh
-5. Enable sudo without password `sudo visudo` ,
+1. Enable `Desktop Sharing` for Controlling in **Master**
+2. Install `openssh-server` for ssh in **Master**
+3. Install `screen` for ssh running in background in **Master**
+4. `chmod +x *` inside `/env` for running environment from ssh in **Master**
+5. Enable sudo without password `sudo visudo` , in **Master**
    Insert following script:
 ```
 eros ALL=(ALL) NOPASSWD: ALL
 %sys ALL=(ALL) NOPASSWD: ALL
 ```
-### ssh-keygen for ssh without password
+### ssh-keygen for ssh without password in **Slave**
 Change `ip_robot` with ip of robot.
 ```
 # ssh-keygen
@@ -28,13 +28,13 @@ Change `ip_robot` with ip of robot.
 # ssh-add
 # ssh ip_robot
 ```
-### Remove modemmanager for non-root access ttyUSB
+### Remove modemmanager for non-root access ttyUSB in **Master**
 ```
 # sudo apt-get remove modemmanager
 # sudo usermod -a -G dialout eros
 # sudo init 6
 ```
-### Setting Up Background Run Application
+### Setting Up Background Run Application in **Master**
 We use `screen` to run this platform in background mode
 ```
 # sudo apt-get update
@@ -66,11 +66,6 @@ We use sublime-text for editor and run through ssh
 # sudo wget -O /usr/local/bin/rmate \https://raw.github.com/aurora/rmate/master/rmate
 # sudo chmod a+x /usr/local/bin/rmate
 ```
-**Running SSH Code**
-
-`ssh -R 52698:localhost:52698 username@pc-name`
-
-Just open Sublime in **Slave** and run `rmate filename` from **Master**
 
 ### Inserting Files to Master and Slave
 **Master**
@@ -84,7 +79,7 @@ Just open Sublime in **Slave** and run `rmate filename` from **Master**
 /ew
 ```
 
-### Setting ERio
+### Setting in **Slave**
 
 Insert `/ew` to **PATH**
 ```
@@ -93,7 +88,7 @@ Insert `/ew` to **PATH**
 # sudo apt-get install php php-xml
 ```
 
-### Edit your hosts
+### Edit your hosts in **Slave**
 ```
 # sudo nano /etc/hosts
 ```
@@ -101,4 +96,4 @@ Put your `ip_robot` and `robot-name` to use ssh with robot name as hostname
 
 Example : `10.42.43.44 tigreal`
 
-**Documented by Khilmi 2017**
+**Documented by Khilmi 2018**
