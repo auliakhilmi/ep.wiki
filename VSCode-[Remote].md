@@ -1,6 +1,6 @@
 # Using **VSCode** for remote code
 
-1. Download **VSCode** [.deb extension for Ubuntu]
+1. [Download **VSCode**](https://code.visualstudio.com/) [.deb extension for Ubuntu]
 ```
 sudo dpkg -i code_xxxx.deb
 ```
