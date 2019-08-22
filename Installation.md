@@ -27,6 +27,8 @@ Change `ip_robot` with ip of robot.
 # ssh-copy-id -i ~/.ssh/id_rsa.pub ip_robot
 # ssh-add
 # ssh ip_robot
+
+to register another robot, repeat it from ssh-copy-id (don't overwrite ssh-keygen)
 ```
 ### Remove modemmanager for non-root access ttyUSB in **Master**
 ```
