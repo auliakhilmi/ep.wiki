@@ -42,7 +42,12 @@ We use `screen` to run this platform in background mode
 # sudo apt-get update
 # sudo apt-get install screen
 ```
-
+### Setting Up Catkin Build in **Master**
+instead using catkin_make, we use catkin build to build our workspace
+```
+# sudo apt-get update
+# sudo apt-get install python-catkin-tools
+```
 
 ### Setting Up Editor
 
